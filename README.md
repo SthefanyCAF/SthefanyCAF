@@ -5,7 +5,7 @@
 # Olá, eu sou a Sthéfany! 👋
 
 ### 🎓 Formação & Foco Profissional
-Sou graduanda em Engenharia de Software (5º Semestre) com foco em Engenharia e Análise de Dados. Minha missão é transformar grandes volumes de dados brutos em inteligência de negócio através de SQL (T-SQL), Python e processos de ETL robustos, sempre prezando por uma entrega visual estratégica e intuitiva.
+Sou graduanda em Engenharia de Software (6º Semestre) com foco em Engenharia e Análise de Dados. Minha missão é transformar grandes volumes de dados brutos em inteligência de negócio através de SQL (T-SQL), Python e processos de ETL robustos, sempre prezando por uma entrega visual estratégica e intuitiva.
 
 ---
 
